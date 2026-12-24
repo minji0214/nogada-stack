@@ -6,7 +6,7 @@
 | 도구 | 이렇게 요청해 보세요 | 진행 상황 |
 | --- | --- | --- |
 | [ux-writer](skills/ux-writer/SKILL.md) | 이 결제 버튼 문구가 어색해. 다듬어 줘. | 지침 초안과 규칙 7개 |
-| [slack-share](skills/slack-share/SKILL.md) | 방금 해결한 거 팀에 공유하게 슬랙용으로 써 줘. | 지침 초안 |
+| [slack-share](skills/slack-share/SKILL.md) | 방금 해결한 거 핵심만 슬랙용으로 써 줘. | 첫 줄에 결론·요청, 붙여넣기용 본문 |
 | [resource-guard](skills/resource-guard/PLAN.md) | 컴퓨터가 멈추기 전에 원인을 알려 줘. | 설계 단계 |
 
 ## 초안 사용법
