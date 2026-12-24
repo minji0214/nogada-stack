@@ -1,0 +1,115 @@
+[
+  {
+    "id": "R01",
+    "title": "익숙한 행동 중심 단어",
+    "rule": "사용자가 하려는 일을 명확히 표현한다. 기술 구현이나 사내 용어는 사용자가 실제로 알아야 할 때만 사용한다.",
+    "examples_generated": [
+      {
+        "input": "정보 조회",
+        "suggestion": "정보 확인",
+        "guard": "조회가 검색 행위를 뜻한다면 검색 또는 찾기를 검토"
+      }
+    ],
+    "evidence_urls": [
+      "https://seed-design.io/foundations/writing",
+      "https://toss.tech/article/21021"
+    ]
+  },
+  {
+    "id": "R02",
+    "title": "문구 목적과 컴포넌트 구분",
+    "rule": "버튼은 행동, 제목은 현재 화면 또는 목적, 상태 메시지는 현재 결과를 전달한다. 같은 개념도 역할에 따라 달라질 수 있다.",
+    "examples_generated": [
+      {
+        "input": "예약 등록 진행",
+        "suggestion": "예약하기",
+        "guard": "버튼이 최종 예약 확정이라면 예약 확정으로 구분"
+      }
+    ],
+    "evidence_urls": [
+      "https://docs.tossplace.com/guide/front-integration/plugin/design/ux-writing.html",
+      "https://www.krds.go.kr/html/site/global/global_07.html"
+    ]
+  },
+  {
+    "id": "R03",
+    "title": "빈 화면의 다음 행동",
+    "rule": "빈 상태가 정상인 경우 무엇이 없는지 알려주고, 가능하다면 다음 행동을 안내한다. 실제로 눌러볼 수 없는 행동을 만들지 않는다.",
+    "examples_generated": [
+      {
+        "input": "데이터가 존재하지 않습니다",
+        "suggestion": "아직 등록된 리뷰가 없어요.",
+        "guard": "대상과 빈 이유를 UI 문맥에서 확인"
+      }
+    ],
+    "evidence_urls": [
+      "https://wwit.design/2021/03/26/baemin/"
+    ]
+  },
+  {
+    "id": "R04",
+    "title": "오류와 회복 경로",
+    "rule": "확인된 상황과 사용자가 할 수 있는 다음 행동을 알려준다. 모르는 원인, 임의의 재시도 시간, 확인되지 않은 성공 상태를 추정하지 않는다.",
+    "examples_generated": [
+      {
+        "input": "Unknown error",
+        "suggestion": "요청을 완료하지 못했어요.",
+        "guard": "실제로 재시도가 안전하고 가능한 경우에만 다시 시도 CTA 제안"
+      }
+    ],
+    "evidence_urls": [
+      "https://toss.tech/article/21021",
+      "https://seed-design.io/foundations/writing",
+      "https://www.krds.go.kr/html/site/global/global_07.html"
+    ]
+  },
+  {
+    "id": "R05",
+    "title": "톤은 브랜드에 맞게",
+    "rule": "해요체, 합니다체, 명사형은 서비스와 화면 유형에 맞춰 정한다. 친근함을 일률적으로 강제하지 않는다. 금전·탈퇴와 같은 민감하거나 되돌리기 어려운 상황에서는 명확성을 우선한다.",
+    "examples_generated": [
+      {
+        "input": "탈퇴하시겠습니까?",
+        "suggestion": "회원 탈퇴할까요?",
+        "guard": "삭제되는 정보와 복구 가능 여부를 실제 정책에서 확인"
+      }
+    ],
+    "evidence_urls": [
+      "https://v3.seed-design.io/foundations/voice-and-tone",
+      "https://bcut.baemin.com/6287/",
+      "https://docs.tossplace.com/guide/front-integration/plugin/design/ux-writing.html"
+    ]
+  },
+  {
+    "id": "R06",
+    "title": "과도한 존칭 및 기계 번역투 점검",
+    "rule": "높임 표현의 중복, 불필요한 명사화, 의미 없는 내부 상태를 탐지하되 법적/기술적으로 필요한 용어는 예외 처리한다.",
+    "examples_generated": [
+      {
+        "input": "인증이 완료되었습니다",
+        "suggestion": "인증을 마쳤어요.",
+        "guard": "실제로 사용자 행동을 완료한 상태인지 확인하고 브랜드 말투를 유지"
+      }
+    ],
+    "evidence_urls": [
+      "https://seed-design.io/foundations/writing",
+      "https://toss.tech/article/8-writing-principles-of-toss"
+    ]
+  },
+  {
+    "id": "R07",
+    "title": "동일한 개념의 표기 일관성",
+    "rule": "제품 안에서 동일 의도에는 승인한 용어를 사용한다. 찜/저장/관심, 예약/신청처럼 뜻이 다를 수 있는 용어는 맥락 없이 통일하지 않는다.",
+    "examples_generated": [
+      {
+        "input": "관심 상품에 북마크 됐어요",
+        "suggestion": "찜 목록에 추가했어요.",
+        "guard": "서비스가 실제로 찜이라는 기능명을 사용하는 경우만"
+      }
+    ],
+    "evidence_urls": [
+      "https://bcut.baemin.com/6287/",
+      "https://v3.seed-design.io/foundations/voice-and-tone"
+    ]
+  }
+]
